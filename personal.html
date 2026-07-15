@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Alvin Buid</title>
+  <meta name="description" content="Alvin Buid — computer engineer from Rizal, Philippines. Mobile apps, websites, networks, and the occasional robot." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,700;1,9..144,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="personal.css" />
+</head>
+<body>
+
+  <header class="top">
+    <span class="wordmark">Alvin Buid</span>
+    <nav>
+      <a href="#work">work</a>
+      <a href="#projects">projects</a>
+      <a href="#contact">say hi</a>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- ===== Intro ===== -->
+    <section class="intro">
+      <h1>Hey, I'm Alvin.</h1>
+      <p class="lede">
+        I'm a computer engineer from Rizal, Philippines. For the past ten years I've been
+        building mobile apps, putting up websites, running network cables (and sometimes
+        pointing radio antennas), and generally being the person people call when
+        something with a screen stops working.
+      </p>
+      <p class="lede">
+        These days I work on a US lending system — debugging, testing, and shipping
+        fixes. Before that I spent three years writing React Native apps.
+      </p>
+      <p class="intro-links">
+        <a href="mailto:vin.buid@gmail.com">vin.buid@gmail.com</a>
+        <span class="dot">·</span>
+        <a href="#work">or scroll down for the long version ↓</a>
+      </p>
+    </section>
+
+    <!-- ===== Story ===== -->
+    <section class="block">
+      <h2>How I got here</h2>
+      <p>
+        My first job out of college wasn't glamorous: I was a Game Master for Nexon mobile
+        games — answering player tickets, moderating forums, writing bug reports in JIRA,
+        and building little macros to answer the same questions faster. It taught me two
+        things: how software actually breaks in the wild, and how to explain technical
+        problems to people who just want their game to work.
+      </p>
+      <p>
+        From there I moved to a trading company as their one-man IT department. I fixed
+        computers, secured the network, and set up point-to-point Ubiquiti radio links
+        between buildings. Somewhere in between all that, I taught myself React Native and
+        built them an inventory system that the whole company ended up running on. That
+        app is still my favorite thing I've shipped — not because it was fancy, but
+        because real people used it every single day.
+      </p>
+      <p>
+        That led to three years as a mobile developer at a transport company, keeping
+        an app fast and shipping weekly updates through staging and production. I also
+        took on freelance web work along the way — WordPress builds, JavaScript, SEO —
+        for a marketing agency in the US.
+      </p>
+      <p>
+        Now I'm on the engineering support side of a US lending platform: MySQL, Azure
+        DevOps, and a steady stream of bugs that need finding, fixing, and shipping.
+      </p>
+    </section>
+
+    <!-- ===== Work history ===== -->
+    <section class="block" id="work">
+      <h2>Where I've worked</h2>
+
+      <div class="job">
+        <div class="job-head">
+          <h3>Global Strategic BPS</h3>
+          <span class="job-when">Dec 2024 — now</span>
+        </div>
+        <p class="job-role">Web Support Engineer</p>
+        <p>
+          I debug, test, and deploy PBIs on a US lending system. Lots of time in MySQL
+          Workbench, Azure DevOps for the task pipeline, Zoho Desk for tickets.
+        </p>
+      </div>
+
+      <div class="job">
+        <div class="job-head">
+          <h3>Scott Le Roy Marketing</h3>
+          <span class="job-when">Oct 2023 — Apr 2024</span>
+        </div>
+        <p class="job-role">Web Developer / Setup Specialist</p>
+        <p>
+          Built client websites with WordPress and JavaScript, set project timelines,
+          and handled SEO so the sites actually got found.
+        </p>
+      </div>
+
+      <div class="job">
+        <div class="job-head">
+          <h3>Instant Online Transport</h3>
+          <span class="job-when">Apr 2021 — May 2024</span>
+        </div>
+        <p class="job-role">React Native / JavaScript &amp; Java Developer</p>
+        <p>
+          Three years on one mobile app: weekly optimizations to keep it lightweight,
+          Git for everything, and a proper staging-to-production release routine.
+        </p>
+      </div>
+
+      <div class="job">
+        <div class="job-head">
+          <h3>Sinogold Trading</h3>
+          <span class="job-when">Mar 2019 — Apr 2021</span>
+        </div>
+        <p class="job-role">IT Engineer / Mobile App Developer</p>
+        <p>
+          The everything role — Android and React Native development, VB.NET, IT support,
+          network security, MySQL and Firebase, REST APIs, and Ubiquiti wireless links
+          between sites. Built their inventory system from scratch.
+        </p>
+      </div>
+
+      <div class="job">
+        <div class="job-head">
+          <h3>Gameops Inc. (Nexon M)</h3>
+          <span class="job-when">Oct 2015 — Aug 2018</span>
+        </div>
+        <p class="job-role">Game Operations Specialist</p>
+        <p>
+          Game testing, Game Master duties, JIRA bug reports for the dev team, forum and
+          event moderation, and macros to handle player issues faster.
+        </p>
+      </div>
+    </section>
+
+    <!-- ===== Projects ===== -->
+    <section class="block" id="projects">
+      <h2>Things I've built</h2>
+
+      <div class="project">
+        <h3>An inventory system a whole company ran on</h3>
+        <p>
+          React Native on the front, MySQL and Firebase behind a REST API. Built for
+          Sinogold Trading while I was their IT engineer — it replaced their manual
+          stock-keeping and became part of the daily routine.
+        </p>
+      </div>
+
+      <div class="project">
+        <h3>WARKAJAR, my thesis robot</h3>
+        <p>
+          For my Computer Engineering thesis in 2015, we built a robot that received
+          text and images wirelessly and displayed them as announcements and schedules.
+          Equal parts soldering, debugging, and praying before the defense.
+        </p>
+      </div>
+
+      <div class="project">
+        <h3>A transport app, kept alive and fast for three years</h3>
+        <p>
+          Not a single build but hundreds of them — weekly performance passes, careful
+          releases, and the unglamorous work of keeping a production app healthy.
+        </p>
+      </div>
+    </section>
+
+    <!-- ===== Toolbox ===== -->
+    <section class="block">
+      <h2>What's in my toolbox</h2>
+      <p>
+        <strong>Most days:</strong> JavaScript, React Native, MySQL, Git, Azure DevOps.
+      </p>
+      <p>
+        <strong>Plenty of mileage:</strong> Java, PHP, VB.NET, C/C++, C#, Node.js,
+        WordPress, Firebase, SQLite, Microsoft SQL Server, HTML &amp; CSS, Bootstrap, jQuery.
+      </p>
+      <p>
+        <strong>The hardware side:</strong> Ubiquiti point-to-point wireless, computer
+        networking, Arduino, and I've reformatted more PCs than I can count.
+      </p>
+      <p class="aside">
+        Also: JIRA, Zoho Desk, Google Cloud Platform, Android Studio — and I speak
+        English and Tagalog, both fluently.
+      </p>
+    </section>
+
+    <!-- ===== Contact ===== -->
+    <section class="block" id="contact">
+      <h2>Say hi</h2>
+      <p>
+        I'm open to interesting work — mobile, web, or anything in between.
+        The fastest way to reach me is email:
+        <a href="mailto:vin.buid@gmail.com">vin.buid@gmail.com</a>.
+      </p>
+      <p class="aside">Based in Rizal, Philippines 🇵🇭</p>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <p>Alvin Buid · Hand-coded with plain HTML &amp; CSS, no framework needed.</p>
+  </footer>
+
+</body>
+</html>

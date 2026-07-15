@@ -1,0 +1,484 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Alvin Buid — Computer Engineer</title>
+  <meta name="description" content="Alvin Buid — Computer Engineer specializing in mobile development, web development, networking, and IT support. Based in Rizal, Philippines." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ===== Navigation ===== -->
+  <nav class="nav" id="nav">
+    <div class="nav-inner">
+      <a href="#top" class="nav-logo"><span class="mono accent">&lt;</span>AB<span class="mono accent">/&gt;</span></a>
+      <div class="nav-right">
+        <div class="bulb-wrap">
+          <button id="themeToggle" class="bulb-btn" aria-label="Switch between dark and light theme" title="Lights on/off">
+            <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <g class="bulb-rays">
+                <line x1="12" y1="0.8" x2="12" y2="2.4"/>
+                <line x1="4.2" y1="3.4" x2="5.3" y2="4.5"/>
+                <line x1="19.8" y1="3.4" x2="18.7" y2="4.5"/>
+                <line x1="1.5" y1="10" x2="3.1" y2="10"/>
+                <line x1="22.5" y1="10" x2="20.9" y2="10"/>
+              </g>
+              <path class="bulb-glass" d="M12 4.5a5.5 5.5 0 0 0-3.2 9.97c.7.51 1.2 1.28 1.2 2.13v.4h4v-.4c0-.85.5-1.62 1.2-2.13A5.5 5.5 0 0 0 12 4.5z"/>
+              <line x1="10" y1="19.5" x2="14" y2="19.5"/>
+              <line x1="10.6" y1="21.5" x2="13.4" y2="21.5"/>
+            </svg>
+          </button>
+          <div class="click-me" id="clickMe" aria-hidden="true">
+            <span class="click-me-label mono">press me!</span>
+            <svg class="click-me-cursor" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true">
+              <path d="M5.5 3.2 18.2 12l-5.6 1.1 3.2 6.2-2.7 1.4-3.2-6.3-4.4 3.8z" fill="currentColor" stroke="var(--bg)" stroke-width="1"/>
+            </svg>
+            <span class="click-ripple"></span>
+          </div>
+        </div>
+        <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact" class="nav-cta">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- ===== Hero ===== -->
+  <header class="hero" id="top">
+    <div class="hero-bg" aria-hidden="true"></div>
+    <div class="container hero-inner">
+      <div class="hero-text">
+      <p class="hero-kicker mono reveal">Hi, my name is</p>
+      <h1 class="hero-name reveal">Alvin Buid.</h1>
+      <h2 class="hero-title reveal">I build software, apps &amp; networks.</h2>
+      <p class="hero-desc reveal">
+        Computer Engineer with <strong>10+ years</strong> of hands-on experience across
+        mobile app development, web development, network operations, and technical support —
+        delivering complex projects with efficiency and quality.
+      </p>
+      <div class="hero-actions reveal">
+        <a href="#experience" class="btn btn-primary">View my work</a>
+        <a href="#contact" class="btn btn-ghost">Get in touch</a>
+      </div>
+      <div class="hero-meta reveal">
+        <span class="mono">📍 Rizal, Philippines</span>
+        <span class="mono">💼 Web Support Engineer @ Global Strategic</span>
+      </div>
+      </div>
+      <div class="hero-photo reveal">
+        <div class="hero-photo-ring">
+          <img src="profile.png" alt="Portrait of Alvin Buid" width="300" height="300" />
+        </div>
+      </div>
+    </div>
+    <a href="#about" class="scroll-hint" aria-label="Scroll down"><span></span></a>
+  </header>
+
+  <main>
+    <!-- ===== About ===== -->
+    <section class="section" id="about">
+      <div class="container">
+        <h2 class="section-title reveal"><span class="mono accent">01.</span> About Me</h2>
+        <div class="about-grid">
+          <div class="about-text reveal">
+            <p>
+              I'm a Computer Engineer from Rizal, Philippines, with a career spanning
+              <strong>game operations, mobile development, web development, and enterprise support</strong>.
+              I earned my B.S. in Computer Engineering from Colegio de Montalban, where I built a
+              robotics thesis project before entering the industry.
+            </p>
+            <p>
+              Over the past decade I've shipped a production <strong>React Native inventory system</strong>,
+              maintained transport-industry mobile apps through staging-to-production release cycles,
+              built WordPress and JavaScript websites with SEO in mind, and currently
+              <strong>debug, test, and deploy features for a US lending system</strong> using Azure DevOps
+              and MySQL.
+            </p>
+            <p>
+              I'm equally comfortable in front of code, a database, or a Ubiquiti radio antenna —
+              I like solving the whole problem, not just one layer of it.
+            </p>
+          </div>
+          <div class="about-stats reveal">
+            <div class="stat-card">
+              <span class="stat-num" data-count="10">0</span><span class="stat-plus">+</span>
+              <span class="stat-label">Years of experience</span>
+            </div>
+            <div class="stat-card">
+              <span class="stat-num" data-count="5">0</span>
+              <span class="stat-label">Companies &amp; industries</span>
+            </div>
+            <div class="stat-card">
+              <span class="stat-num" data-count="10">0</span><span class="stat-plus">+</span>
+              <span class="stat-label">Languages &amp; frameworks</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Skills ===== -->
+    <section class="section section-alt" id="skills">
+      <div class="container">
+        <h2 class="section-title reveal"><span class="mono accent">02.</span> Skills</h2>
+        <div class="skills-grid">
+          <div class="skill-card reveal">
+            <div class="skill-icon">⌨️</div>
+            <h3>Languages</h3>
+            <ul class="tag-list">
+              <li>JavaScript</li><li>Java</li><li>C++</li><li>C</li><li>C#</li>
+              <li>PHP</li><li>VB.NET</li><li>HTML</li><li>CSS</li>
+            </ul>
+          </div>
+          <div class="skill-card reveal">
+            <div class="skill-icon">📱</div>
+            <h3>Mobile &amp; Web</h3>
+            <ul class="tag-list">
+              <li>React Native</li><li>Node.js</li><li>WordPress</li><li>Bootstrap</li>
+              <li>jQuery</li><li>REST APIs</li><li>SEO</li><li>Android Studio</li>
+            </ul>
+          </div>
+          <div class="skill-card reveal">
+            <div class="skill-icon">🗄️</div>
+            <h3>Databases</h3>
+            <ul class="tag-list">
+              <li>MySQL</li><li>Microsoft SQL Server</li><li>Firebase</li>
+              <li>SQLite</li><li>phpMyAdmin</li><li>MS Access</li>
+            </ul>
+          </div>
+          <div class="skill-card reveal">
+            <div class="skill-icon">🌐</div>
+            <h3>Networking &amp; Hardware</h3>
+            <ul class="tag-list">
+              <li>Ubiquiti / P2P Wireless</li><li>Computer Networking</li>
+              <li>Arduino</li><li>PC Repair &amp; Reformatting</li>
+            </ul>
+          </div>
+          <div class="skill-card reveal">
+            <div class="skill-icon">🛠️</div>
+            <h3>Tools &amp; Platforms</h3>
+            <ul class="tag-list">
+              <li>Git</li><li>Azure DevOps</li><li>JIRA</li><li>Zoho Desk</li>
+              <li>Google Cloud Platform</li><li>MySQL Workbench</li>
+            </ul>
+          </div>
+          <div class="skill-card reveal">
+            <div class="skill-icon">🤝</div>
+            <h3>Operations</h3>
+            <ul class="tag-list">
+              <li>Bug Reporting &amp; QA</li><li>Helpdesk Automation</li>
+              <li>Staging → Production Deploys</li><li>Community Moderation</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Experience ===== -->
+    <section class="section" id="experience">
+      <div class="container">
+        <h2 class="section-title reveal"><span class="mono accent">03.</span> Experience</h2>
+        <div class="timeline">
+
+          <article class="timeline-item reveal">
+            <div class="timeline-dot current"></div>
+            <div class="timeline-card">
+              <span class="timeline-date mono">Dec 2024 — Present</span>
+              <h3>Web Support Engineer</h3>
+              <p class="timeline-company">Global Strategic Business Process Solutions Inc.</p>
+              <ul>
+                <li>Debug, test, and deploy PBIs for a US lending system</li>
+                <li>Manage bug/task distribution through Azure DevOps</li>
+                <li>Perform frequent database modification via MySQL Workbench</li>
+                <li>Handle support workflows with Zoho Desk ticketing</li>
+              </ul>
+              <div class="tag-list sm"><span>Azure DevOps</span><span>MySQL</span><span>Zoho Desk</span></div>
+            </div>
+          </article>
+
+          <article class="timeline-item reveal">
+            <div class="timeline-dot"></div>
+            <div class="timeline-card">
+              <span class="timeline-date mono">Oct 2023 — Apr 2024</span>
+              <h3>Web Developer / Setup Specialist</h3>
+              <p class="timeline-company">Scott Le Roy Marketing</p>
+              <ul>
+                <li>Built websites with JavaScript and WordPress</li>
+                <li>Planned and delivered project timelines for web builds</li>
+                <li>Applied SEO practices as a quality measure</li>
+              </ul>
+              <div class="tag-list sm"><span>JavaScript</span><span>WordPress</span><span>SEO</span></div>
+            </div>
+          </article>
+
+          <article class="timeline-item reveal">
+            <div class="timeline-dot"></div>
+            <div class="timeline-card">
+              <span class="timeline-date mono">Apr 2021 — May 2024</span>
+              <h3>React Native / JavaScript &amp; Java Developer</h3>
+              <p class="timeline-company">Instant Online Transport (IOT) Inc.</p>
+              <ul>
+                <li>Built robust mobile applications with JavaScript &amp; React Native</li>
+                <li>Delivered weekly code optimizations for lightweight app performance</li>
+                <li>Managed releases across staging and production environments with Git</li>
+              </ul>
+              <div class="tag-list sm"><span>React Native</span><span>Java</span><span>Git</span></div>
+            </div>
+          </article>
+
+          <article class="timeline-item reveal">
+            <div class="timeline-dot"></div>
+            <div class="timeline-card">
+              <span class="timeline-date mono">Mar 2019 — Apr 2021</span>
+              <h3>IT Engineer / Mobile App Developer</h3>
+              <p class="timeline-company">Sinogold Trading Inc.</p>
+              <ul>
+                <li>Built the company's inventory system in React Native, used in production</li>
+                <li>Deployed P2P wireless data links using Ubiquiti radio technology</li>
+                <li>Integrated MySQL and Firebase with REST APIs for data workflows</li>
+                <li>Handled IT support, network security, and database management</li>
+              </ul>
+              <div class="tag-list sm"><span>React Native</span><span>Ubiquiti</span><span>Firebase</span><span>VB.NET</span></div>
+            </div>
+          </article>
+
+          <article class="timeline-item reveal">
+            <div class="timeline-dot"></div>
+            <div class="timeline-card">
+              <span class="timeline-date mono">Oct 2015 — Aug 2018</span>
+              <h3>Game Operations Specialist</h3>
+              <p class="timeline-company">Gameops Inc. — Nexon M Department</p>
+              <ul>
+                <li>Contributed to game development, testing, and Game Master operations</li>
+                <li>Filed bug reports in JIRA for the development team</li>
+                <li>Moderated forums and events; built macros to resolve player issues</li>
+              </ul>
+              <div class="tag-list sm"><span>JIRA</span><span>QA Testing</span><span>Automation</span></div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Projects ===== -->
+    <section class="section section-alt" id="projects">
+      <div class="container">
+        <h2 class="section-title reveal"><span class="mono accent">04.</span> Featured Projects</h2>
+
+        <article class="app-showcase reveal">
+          <div class="app-showcase-info">
+            <p class="project-sub mono">Personal Project · React Native &amp; Expo · iOS</p>
+            <h3>MoneyMonk 🐒</h3>
+            <p>
+              A budget, expense, and debt tracker I designed and built from scratch.
+              Track spending by category on a cashflow dashboard with a calendar view,
+              schedule recurring bills, record every income source, and pay off debts
+              smartly with Avalanche &amp; Snowball methods — including a What-If
+              simulator that shows how each decision changes your debt-free date.
+              Dark and light themes, multi-currency, and all data stored locally
+              with backup &amp; restore.
+            </p>
+            <div class="tag-list sm">
+              <span>React Native</span><span>Expo</span><span>iOS</span>
+              <span>Expense Tracking</span><span>Bills</span><span>Debt Payoff</span>
+              <span>What-If Simulator</span>
+            </div>
+          </div>
+
+          <p class="phone-row-label mono">The app</p>
+          <div class="phone-row">
+            <figure class="phone">
+              <img src="moneymonk/dashboard.png" alt="MoneyMonk dashboard — monthly cashflow, quick actions, and calendar view" loading="lazy" />
+            </figure>
+            <figure class="phone">
+              <img src="moneymonk/expenses.png" alt="MoneyMonk expenses page — monthly total spent and transaction list" loading="lazy" />
+            </figure>
+            <figure class="phone">
+              <img src="moneymonk/bills.png" alt="MoneyMonk bills page — active, monthly, and upcoming recurring bills" loading="lazy" />
+            </figure>
+            <figure class="phone">
+              <img src="moneymonk/income.png" alt="MoneyMonk income page — this month and all-time income totals" loading="lazy" />
+            </figure>
+            <figure class="phone">
+              <img src="moneymonk/debts.png" alt="MoneyMonk debts page — total debt, minimum per month, APR, and What-If simulator" loading="lazy" />
+            </figure>
+            <figure class="phone">
+              <img src="moneymonk/settings-dark.png" alt="MoneyMonk settings in dark theme — appearance, currency, and categories" loading="lazy" />
+            </figure>
+            <figure class="phone">
+              <img src="moneymonk/settings-light.png" alt="MoneyMonk settings in light theme" loading="lazy" />
+            </figure>
+            <figure class="phone">
+              <img src="moneymonk/settings-data.png" alt="MoneyMonk data controls — local storage with backup and restore" loading="lazy" />
+            </figure>
+            <figure class="phone">
+              <img src="moneymonk/create-account.png" alt="MoneyMonk create account screen" loading="lazy" />
+            </figure>
+          </div>
+
+          <p class="phone-row-label mono">Onboarding</p>
+          <div class="phone-row">
+            <figure class="phone">
+              <img src="moneymonk/onb-welcome.png" alt="Onboarding — welcome to MoneyMonk" loading="lazy" />
+            </figure>
+            <figure class="phone">
+              <img src="moneymonk/onb-expenses.png" alt="Onboarding — track every expense by category" loading="lazy" />
+            </figure>
+            <figure class="phone">
+              <img src="moneymonk/onb-income.png" alt="Onboarding — see what's coming in from every income source" loading="lazy" />
+            </figure>
+            <figure class="phone">
+              <img src="moneymonk/onb-debts.png" alt="Onboarding — crush your debts with payoff timelines" loading="lazy" />
+            </figure>
+            <figure class="phone">
+              <img src="moneymonk/onb-bills.png" alt="Onboarding — never miss a bill with recurring schedules" loading="lazy" />
+            </figure>
+            <figure class="phone">
+              <img src="moneymonk/onb-whatif.png" alt="Onboarding — plan your moves with the What-If calculator" loading="lazy" />
+            </figure>
+            <figure class="phone">
+              <img src="moneymonk/onb-allset.png" alt="Onboarding — you're all set, get started" loading="lazy" />
+            </figure>
+          </div>
+        </article>
+
+        <article class="app-showcase reveal">
+          <div class="app-showcase-info">
+            <p class="project-sub mono">Personal Project · Web App · Live on Vercel</p>
+            <h3><a href="https://leavedeskapp.vercel.app" target="_blank" rel="noopener">LeaveDesk 🗂️</a></h3>
+            <p>
+              A leave management system for companies that need employee leaves tracked,
+              maintained, and access-controlled — so managers and supervisors spend less
+              time on filing admin. Role-based sign-in per team, a dashboard with request
+              stats and approval workflow, team leave balances with sick-leave accrual,
+              five leave types with shift-hour computation, CSV import/export, and
+              per-team color themes with full employee management.
+            </p>
+            <div class="tag-list sm">
+              <span>JavaScript</span><span>Vercel</span><span>Access Control</span>
+              <span>Approval Workflow</span><span>Leave Accrual</span><span>CSV Export</span>
+            </div>
+            <p class="app-showcase-link"><a href="https://leavedeskapp.vercel.app" target="_blank" rel="noopener">Try it live → leavedeskapp.vercel.app</a></p>
+          </div>
+
+          <div class="shot-row">
+            <figure class="shot">
+              <span class="shot-bar" aria-hidden="true"><i></i><i></i><i></i></span>
+              <img src="leavedesk/login.png" alt="LeaveDesk sign-in — select your team and name, password-protected accounts" loading="lazy" />
+            </figure>
+            <figure class="shot">
+              <span class="shot-bar" aria-hidden="true"><i></i><i></i><i></i></span>
+              <img src="leavedesk/dashboard.png" alt="LeaveDesk manager dashboard — request totals, pending approvals, and leave requests table" loading="lazy" />
+            </figure>
+            <figure class="shot">
+              <span class="shot-bar" aria-hidden="true"><i></i><i></i><i></i></span>
+              <img src="leavedesk/team-balance.png" alt="LeaveDesk team leave balance — each employee's remaining vacation and sick leave" loading="lazy" />
+            </figure>
+            <figure class="shot">
+              <span class="shot-bar" aria-hidden="true"><i></i><i></i><i></i></span>
+              <img src="leavedesk/file-leave.png" alt="LeaveDesk file a leave — vacation, sick, maternity, paternity, and bereavement types with live balance" loading="lazy" />
+            </figure>
+            <figure class="shot">
+              <span class="shot-bar" aria-hidden="true"><i></i><i></i><i></i></span>
+              <img src="leavedesk/my-leaves.png" alt="LeaveDesk leave history — submitted requests with status, filed by, and reviewed by" loading="lazy" />
+            </figure>
+            <figure class="shot">
+              <span class="shot-bar" aria-hidden="true"><i></i><i></i><i></i></span>
+              <img src="leavedesk/settings.png" alt="LeaveDesk settings — team color themes and employee list management" loading="lazy" />
+            </figure>
+          </div>
+        </article>
+
+        <div class="projects-grid">
+          <article class="project-card reveal">
+            <div class="project-icon">🤖</div>
+            <h3>WARKAJAR Robot</h3>
+            <p class="project-sub mono">Robotics Thesis · 2015</p>
+            <p>
+              A robotics thesis project providing seamless wireless transmission of text and
+              images to display announcements and schedules — combining embedded hardware,
+              wireless communication, and display software.
+            </p>
+            <div class="tag-list sm"><span>Robotics</span><span>Wireless</span><span>Embedded</span></div>
+          </article>
+          <article class="project-card reveal">
+            <div class="project-icon">📦</div>
+            <h3>Inventory Management System</h3>
+            <p class="project-sub mono">React Native · Production App</p>
+            <p>
+              A cross-platform inventory app built for Sinogold Trading and used company-wide
+              for real data storage — backed by MySQL and Firebase through REST APIs.
+            </p>
+            <div class="tag-list sm"><span>React Native</span><span>MySQL</span><span>Firebase</span><span>REST API</span></div>
+          </article>
+          <article class="project-card reveal">
+            <div class="project-icon">🚚</div>
+            <h3>Transport Mobile Application</h3>
+            <p class="project-sub mono">React Native · 3 Years of Releases</p>
+            <p>
+              Long-term development on a transport platform's mobile app — weekly performance
+              optimization, Git-based release management, and staged rollouts from testing to
+              production.
+            </p>
+            <div class="tag-list sm"><span>JavaScript</span><span>Java</span><span>CI Workflow</span></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Education ===== -->
+    <section class="section" id="education">
+      <div class="container">
+        <h2 class="section-title reveal"><span class="mono accent">05.</span> Education &amp; Languages</h2>
+        <div class="edu-grid">
+          <div class="edu-card reveal">
+            <div class="project-icon">🎓</div>
+            <h3>B.S. Computer Engineering</h3>
+            <p class="timeline-company">Colegio de Montalban</p>
+            <p class="mono edu-date">2010 — 2015 · Rodriguez, Rizal</p>
+          </div>
+          <div class="edu-card reveal">
+            <div class="project-icon">🗣️</div>
+            <h3>Languages</h3>
+            <p><strong>English</strong> — Full Professional Proficiency</p>
+            <p><strong>Tagalog</strong> — Full Professional Proficiency</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Contact ===== -->
+    <section class="section section-contact" id="contact">
+      <div class="container">
+        <h2 class="section-title centered reveal"><span class="mono accent">06.</span> Get In Touch</h2>
+        <p class="contact-lead reveal">
+          I'm open to new opportunities in software development, mobile apps, and engineering roles.
+          Whether you have a question or a project in mind — my inbox is always open.
+        </p>
+        <div class="contact-actions reveal">
+          <a href="mailto:vin.buid@gmail.com" class="btn btn-primary btn-lg">📧 vin.buid@gmail.com</a>
+          <a href="tel:+639524882817" class="btn btn-ghost btn-lg">📞 0952 488 2817</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p class="mono">Designed &amp; built by Alvin Buid · © <span id="year"></span></p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
