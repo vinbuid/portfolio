@@ -608,8 +608,10 @@ body.light .hero-photo-ring { box-shadow: 0 12px 50px rgba(21, 128, 61, 0.22); }
 /* ===== Responsive ===== */
 @media (max-width: 820px) {
   .hero-inner { flex-direction: column-reverse; align-items: flex-start; gap: 36px; }
-  .hero { padding-top: 110px; }
+  .hero { padding-top: 110px; padding-bottom: 48px; }
   .hero-photo-ring { width: 190px; height: 190px; padding: 4px; }
+  .scroll-hint { display: none; }   /* overlapped hero text on short screens */
+  .click-me { display: none; }      /* floated over content below the fixed nav */
   .about-grid { grid-template-columns: 1fr; }
   .about-stats { grid-template-columns: repeat(3, 1fr); }
   .stat-card { padding: 16px; text-align: center; }

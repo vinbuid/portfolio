@@ -61,3 +61,9 @@ themeToggle.addEventListener("click", () => {
   localStorage.setItem("theme", light ? "light" : "dark");
   clickMe.classList.add("gone");
 });
+// Dismiss the hint once the visitor starts reading, so it never sits over text
+window.addEventListener(
+  "scroll",
+  () => { if (window.scrollY > 60) clickMe.classList.add("gone"); },
+  { passive: true }
+);
